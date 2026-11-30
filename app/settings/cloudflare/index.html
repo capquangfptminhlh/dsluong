@@ -76,7 +76,7 @@
     <script>
       (function() {
         try {
-          var VER = 'nd_sw_v4.9';
+          var VER = 'nd_sw_v5.0';
           if (localStorage.getItem('nd_cache_ver') !== VER) {
             localStorage.setItem('nd_cache_ver', VER);
             var cleanPromises = [];
@@ -95,16 +95,16 @@
               );
             }
             Promise.all(cleanPromises).then(function() {
-              if (!window.location.search.includes('v=4.9')) {
-                window.location.replace(window.location.pathname + '?v=4.9');
+              if (!window.location.search.includes('v=5.0')) {
+                window.location.replace(window.location.pathname + '?v=5.0');
               }
             });
           }
         } catch (e) {}
       })();
     </script>
-    <script type="module" crossorigin src="/assets/index-BtVZ45_Y.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CJjttre_.css">
+    <script type="module" crossorigin src="/assets/index-CNAqBUxA.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Do10akgn.css">
   </head>
   <body>
     <div id="root"></div>
