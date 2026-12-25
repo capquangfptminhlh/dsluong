@@ -1,5 +1,5 @@
-/* Service Worker cho Nhà Thuốc Nhân Đức (Chuẩn PWA GPP - Network First Auto-Update v6.8) */
-const CACHE_NAME = 'nhanduc-gpp-v6.8';
+/* Service Worker cho Nhà Thuốc Nhân Đức (Chuẩn PWA GPP - Network First Auto-Update v6.9) */
+const CACHE_NAME = 'nhanduc-gpp-v6.9';
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',
